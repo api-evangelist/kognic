@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kognic is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Kognic provides a purpose‑built human‑in‑the‑loop annotation platform for autonomous driving. Founded in 2018 in Gothenburg, Sweden, it offers multi‑sensor annotation tools and specialist workforce services for OEMs and Tier 1 suppliers. The platform supports camera, LiDAR and radar data across perception, planning and end‑to‑end model training, delivering high‑quality training data at scale for autonomous vehicle development.
 
-**Areas:** Company
+**Areas:** Company · Annotation · Autonomous Vehicles · AI · Data Platform
 
 ## Kognic on APIs.io
 
 Everything profiled for Kognic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kognic/](https://apis.io/providers/kognic/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Kognic API](https://apis.io/apis/kognic/kognic-api/) — API documentation for Kognic's annotation platform
 
 ### Published properties
 
@@ -86,29 +90,35 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.kognic.com)
+- [Documentation](https://developers.kognic.com/)
+- [Getting started](https://developers.kognic.com/docs/getting-started/data-reqs)
+- [Changelog](https://docs.kognic.com/whats-new)
+- [Trust centre](https://trust.kognic.com/)
+- [Terms of service](https://www.kognic.com/terms-conditions-and-policies)
+- [Status](https://status.kognic.com)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 16.9** — emerging · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 69.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 2.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -116,7 +126,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -132,7 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 8.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kognic/](https://apis.io/providers/kognic/).
 
